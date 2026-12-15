@@ -1,114 +1,51 @@
 # Municipal Spending Comparator
 
-## Project overview
+**Comparador de despesas municipais**
 
-Comparison of Brazilian municipal spending by functional area.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Documented scope · implementation and reproduction pending verification.
+
+### Research or development question
 
 How can comparable expenditure profiles support municipal benchmarking?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Harmonize fiscal classifications and denominators; validate comparison outputs against source records.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
 ---
 
-## Historical project documentation
+## Português
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-# 🏛️ Comparador de Gastos Públicos Municipais
-Ferramenta para comparar os investimentos públicos entre municípios brasileiros, por área funcional (educação, saúde, segurança etc.), promovendo transparência, accountability e benchmarking entre gestões públicas.
+### Pergunta de pesquisa ou desenvolvimento
 
----
+Como perfis comparáveis de despesas podem apoiar a avaliação entre municípios?
 
-## 🎯 Objetivo
-- Analisar e comparar os gastos públicos entre diferentes municípios;
-- Facilitar o benchmarking entre áreas de gestão como saúde, educação e segurança;
-- Apoiar o controle social e a formulação de políticas públicas baseadas em evidências.
+### Abordagem analítica proposta
 
----
+Harmonizar classificações fiscais e denominadores; validar comparações contra os registros de origem.
 
-## 🧰 Tecnologias e Ferramentas
-- Python (Pandas, Matplotlib, Seaborn, Plotly)
-- Jupyter Notebooks
-- Git e GitHub
-- Dados abertos do SIOPE, SIOPS, STN e Tesouro Nacional
-- Visualizações interativas para comparações municipais
+### Evidências e reprodutibilidade
 
----
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
-## 📁 Estrutura do Projeto municipal-spending-comparator/
+### Autoria e reutilização
 
-├── data/ # Dados brutos e processados
-
-├── notebooks/ # Notebooks de análise e visualização
-
-├── src/ # Scripts auxiliares e funções
-
-├── preprocessing/ # Limpeza e preparação dos dados
-
-├── outputs/ # Gráficos comparativos e tabelas
-
-├── analise/ # Relatórios e interpretações comparativas
-
-├── docs/ # Documentação técnica e metodológica
-
-├── tests/ # Testes dos scripts e funções
-
-├── README.md # Este arquivo
-
-├── requirements.txt # Dependências do projeto
-
-├── .gitignore # Arquivos ignorados pelo Git
-
-└── LICENSE # Licença do projeto
-
-
-
----
-
-## 📊 Fontes de Dados
-- STN – Secretaria do Tesouro Nacional
-- SIOPE – Sistema de Informações sobre Orçamentos Públicos em Educação
-- SIOPS – Sistema de Informações sobre Orçamentos Públicos em Saúde
-- IBGE – Informações socioeconômicas complementares
-
----
-
-## 🔍 Possíveis Perguntas de Pesquisa
-- Quais municípios investem proporcionalmente mais em saúde, educação ou segurança?
-- Existem padrões de gasto por região, porte populacional ou nível de renda?
-- Como os gastos evoluíram nos últimos anos em diferentes áreas funcionais?
-- Que municípios podem servir de referência (benchmark) em determinada área?
-
----
-
-## 📌 Status do Projeto
-🟢 Em desenvolvimento
-
----
-
-## 📄 Licença
-Este projeto está licenciado sob os termos da **MIT License**.
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
